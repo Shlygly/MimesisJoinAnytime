@@ -1,0 +1,9 @@
+{
+    "name": "JoinAnytime",
+    "description": "Allows players to join the game even after it has already started",
+    "version_number": "0.1.0",
+    "website_url": "https://github.com/Shlygly/MimesisJoinAnytime",
+    "dependencies": [
+        "LavaGang-MelonLoader-0.7.2"
+    ]
+}
